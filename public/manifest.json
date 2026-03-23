@@ -1,0 +1,21 @@
+{
+  "name": "Infinity Saúde",
+  "short_name": "Infinity Saúde",
+  "theme_color": "#0B1F3A",
+  "background_color": "#0B1F3A",
+  "display": "standalone",
+  "orientation": "portrait",
+  "start_url": "/app/patient/login",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
